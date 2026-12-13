@@ -70,8 +70,8 @@ python src/train_unet.py
 ---
 ## 👤 Author
 
-**Omar El-Laban**  
-[GitHub](https://github.com/omarhatem99) | [LinkedIn](https://www.linkedin.com/in/omar-ellaban-355ba4369)
+**Omar Hatem Mohamed** · Machine Learning Engineer  
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed) · oellaban03@gmail.com
 
 ---
 
